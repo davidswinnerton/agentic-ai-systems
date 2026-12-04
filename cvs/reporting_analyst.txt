@@ -1,0 +1,18 @@
+Test candidate A (a made up CV for testing the agent)
+
+Profile
+Reporting analyst with two years in retail, producing weekly sales and stock reports for store and category managers.
+
+Experience
+Reporting Analyst, regional supermarket chain, 2023 to present
+  Built the weekly sales pack in Excel from SQL extracts of the sales database
+  Created Power BI reports on promotions and stock levels for 30 store managers
+  Answered ad hoc questions from category managers and explained the figures in team meetings
+
+Sales Assistant, same supermarket chain, 2021 to 2023
+
+Education
+BA Geography, 2021
+
+Skills
+Microsoft Excel (pivot tables, lookups), SQL, Power BI, data analysis, reporting, communication

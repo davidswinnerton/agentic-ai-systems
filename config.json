@@ -1,5 +1,10 @@
 {
   "data_file": "data/data-science-job-postings-and-skills.zip",
   "data_sha256": "47750dc2eb7f2309183ed7a34704a395ca94d723ba28ca4d4f7a9833148b038e",
-  "country": "United Kingdom"
+  "spelling_file": "data/varcon/varcon.txt",
+  "spelling_sha256": "75af63da46ec12d7eb14b9f1ba8d3898d484dd6872755b73c921b215875a3629",
+  "country": "United Kingdom",
+  "cv_folder": "cvs",
+  "core_skill_share": 0.25,
+  "min_adverts": 24
 }
