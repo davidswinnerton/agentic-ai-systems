@@ -1,0 +1,19 @@
+Test candidate B (a made up CV for testing the agent)
+
+Profile
+Data engineer with four years building data pipelines for an online retailer and a logistics company.
+
+Experience
+Data Engineer, online retailer, 2022 to present
+  Built and maintain Airflow pipelines that load order and stock data into a Snowflake warehouse
+  Wrote PySpark jobs on AWS to process website clickstream data each night
+  Designed the warehouse's data models with dbt and added automated data quality tests
+
+Junior Data Engineer, logistics company, 2020 to 2022
+  Moved reporting extracts from SQL Server into Azure Data Factory pipelines
+
+Education
+BSc Computer Science, 2020
+
+Skills
+Python, SQL, PySpark, Apache Airflow, dbt, Snowflake, AWS, Azure Data Factory, Git, ETL, data modelling

@@ -8,8 +8,10 @@
   "core_skill_share": 0.25,
   "min_adverts": 24,
   "system_prompt": "prompts/system_prompt.txt",
+  "first_system_prompt": "prompts/first_system_prompt.txt",
   "log_folder": "logs",
   "model": "gpt-4o-mini",
   "temperature": 0,
-  "max_steps": 12
+  "max_steps": 14,
+  "number_corrections": 1
 }

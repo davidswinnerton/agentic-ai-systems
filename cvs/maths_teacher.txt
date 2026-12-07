@@ -1,0 +1,18 @@
+Test candidate C (a made up CV for testing the agent)
+
+Profile
+Secondary school maths teacher with eight years in the classroom, moving into data analysis.
+
+Experience
+Maths Teacher and Head of Year, secondary school, 2017 to present
+  Kept the test results of every pupil in the year group in Excel and made charts of each class's progress for heads of department
+  Analysed exam results each summer to find the topics that needed more teaching time, and presented the findings to staff
+  Led a team of six form tutors
+
+Education
+Online course in data analysis with SQL and Python, 2025
+PGCE Secondary Mathematics, 2017
+BSc Mathematics, 2016
+
+Skills
+Excel, statistics, SQL (beginner), Python (beginner), presenting, teaching, leadership
