@@ -1,0 +1,18 @@
+Test candidate D (a made up CV for testing the agent)
+
+Profile
+Machine learning engineer with three years putting computer vision models into production.
+
+Experience
+Machine Learning Engineer, medical imaging start up, 2022 to present
+  Trained and tuned image classification models in PyTorch
+  Packaged models in Docker and deployed them on AWS SageMaker with scheduled retraining
+  Monitored model drift and wrote the alerts in Python
+
+Graduate Software Engineer, software consultancy, 2021 to 2022
+
+Education
+MSc Machine Learning, 2021
+
+Skills
+Python, PyTorch, TensorFlow, computer vision, Docker, Kubernetes, AWS SageMaker, MLOps, Git
